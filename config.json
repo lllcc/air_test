@@ -1,0 +1,13 @@
+{
+  "tile_explorer_package": "com.oakever.tiletrip",
+  "main_activity": "com.meevii.soniclib.MainActivity",
+  "retry_count": 3,
+  "retry_delay": 3,
+  "timeout": 30,
+  "mumu_port": 5555,
+  "platform_urls": {
+    "Darwin": "https://dl.google.com/android/repository/platform-tools-latest-darwin.zip",
+    "Windows": "https://dl.google.com/android/repository/platform-tools-latest-windows.zip",
+    "Linux": "https://dl.google.com/android/repository/platform-tools-latest-linux.zip"
+  }
+}
